@@ -8,3 +8,37 @@ wheels/
 
 # Virtual environments
 .venv
+
+# macOS隠しファイル
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# 作業用ディレクトリ
+.sandbox/
+temp/
+tmp/
+
+# 環境設定ファイル
+.env
+.env.local
+.env.*.local
+
+# IDEファイル
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ログファイル
+*.log
+logs/
+
+# 一時ファイル
+*.tmp
+*.temp
